@@ -36,5 +36,12 @@ Este proyecto es una versión sencilla del juego clásico Snake hecha con React 
 
 \- JavaScript
 
+## Cómo ejecutar el juego
+
+1. Abrir la terminal en la carpeta del proyecto.
+2. Ejecutar el siguiente comando:
+
+```bash
+start index.html
 
 
